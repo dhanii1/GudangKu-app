@@ -16,12 +16,12 @@ For help getting started with Flutter development, view the
 samples, guidance on mobile development, and a full API reference.
 
 
-# ========== GudangKu - Inventory Management App ==========
+# ===== GudangKu - Inventory Management App =====
 **GudangKu** adalah aplikasi mobile berbasis Flutter yang dirancang untuk membantu pemilik usaha kecil menengah (UMKM) dalam mengelola stok barang, memantau aset, dan mencatat riwayat keluar-masuk barang secara digital dan offline.
 
 Aplikasi ini dibuat sebagai solusi praktis pengganti pencatatan stok manual, dengan fitur penyimpanan database lokal (SQLite).
 
-## ========== Fitur Utama ==========
+## ===== Fitur Utama =====
 * **Dashboard Ringkasan**: Menampilkan total nilai aset toko (Rupiah) dan peringatan barang yang stoknya menipis.
 * **Manajemen Barang (CRUD)**:
     * Tambah barang baru dengan detail lengkap (Nama, Harga, Stok, Deskripsi).
@@ -35,14 +35,14 @@ Aplikasi ini dibuat sebagai solusi praktis pengganti pencatatan stok manual, den
     * Bagikan laporan stok opname ke owner.
 * **Login Sederhana**: Sistem autentikasi admin sederhana untuk keamanan akses.
 
-## ========== Teknologi yang Digunakan ==========
+## ===== Teknologi yang Digunakan =====
 * **Framework**: [Flutter](https://flutter.dev/) (Dart)
 * **Database**: [sqflite](https://pub.dev/packages/sqflite) (SQLite Local DB)
 * **State Management**: `setState` (Native)
 * **Penyimpanan Ringan**: [shared_preferences](https://pub.dev/packages/shared_preferences) (Untuk data profil toko)
 * **Sharing**: [share_plus](https://pub.dev/packages/share_plus) (Untuk fitur berbagi teks)
 
-## ========== Struktur Project ==========
+## ===== Struktur Project =====
 lib/
 |--- db/
 |     L--- db_healper.dart              # Konfigurasi database SQLite & Query
